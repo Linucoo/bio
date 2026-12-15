@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3e5a67">
+  <meta name="description" content="Личный блог Льва Линуко. Немного обо мне и мои страницы в Telegram, TikTok и Instagram.">
+  <title>Лев Линуко — личный блог</title>
+  <link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="home">
+  <header class="masthead wrap">
+    <a class="signature" href="#home" aria-label="На главную">
+      <span data-field="name">Лев Линуко</span>
+      <svg viewBox="0 0 157 19" aria-hidden="true">
+        <path d="M3 16Q57 1 152 5Q126 5 103 10"/>
+      </svg>
+    </a>
+    <nav aria-label="Навигация по странице">
+      <a href="#home" class="home-link">Главная</a>
+      <a href="#about">Обо мне</a>
+      <a href="#socials">Соцсети</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="scene">
+      <section class="hero wrap" aria-labelledby="name">
+        <div class="welcome">
+          <p class="hello">
+            <span data-field="greeting"></span>
+            <svg viewBox="0 0 44 39" class="rays" aria-hidden="true">
+              <path d="M4 23Q6 13 10 3M16 28L32 10M23 36L41 31"/>
+            </svg>
+          </p>
+          <h1 id="name"><span data-field="name">Лев Линуко</span><span class="dot" aria-hidden="true">.</span></h1>
+          <p class="intro" data-field="intro"></p>
+          <a class="about-link" href="#about">
+            Обо мне
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V21M5 14L12 21L19 14"/></svg>
+          </a>
+          <svg class="sketch" viewBox="0 0 172 94" aria-hidden="true">
+            <path d="M4 61C28 92 87 93 98 62C106 38 79 31 73 51C66 81 129 84 163 9M138 21Q151 16 165 6Q163 18 166 32"/>
+          </svg>
+        </div>
+        <div class="portrait">
+          <img src="lev.png" width="1086" height="1448" fetchpriority="high"
+               alt="Аниме-персонаж Льва Линуко с рыжеватыми кудрями в тёмном худи сидит в кресле">
+          <svg class="stars" viewBox="0 0 82 90" aria-hidden="true">
+            <path d="M27 21Q24 52 4 54Q26 57 25 85Q30 58 51 56Q30 52 27 21Z"/>
+            <path d="M64 4Q62 20 50 22Q64 25 62 42Q66 26 78 24Q65 21 64 4Z"/>
+          </svg>
+        </div>
+      </section>
+
+      <section class="socials wrap" id="socials" aria-labelledby="social-title">
+        <h2 id="social-title">Мои соцсети</h2>
+        <div class="social-list">
+          <a class="social glass" data-network="telegram" target="_blank" rel="noopener noreferrer">
+            <svg class="brand" viewBox="0 0 56 56" aria-hidden="true">
+              <defs><linearGradient id="tg" x2="0" y2="1">
+                <stop stop-color="#4cc5ff"/><stop offset="1" stop-color="#1389d5"/>
+              </linearGradient></defs>
+              <circle cx="28" cy="28" r="28" fill="url(#tg)"/>
+              <path fill="white" d="M13 26.4C20.8 23 30 19.1 40 15.3C42.5 14.4 43.1 15.8 42.8 18C42 24.7 40.2 34.3 39.2 39.5C38.7 42 37.2 42.8 35 41.3L25.4 34.3C23.8 33.2 23.8 32.4 25.3 31L36.1 20.9C36.6 20.4 36.1 20 35.5 20.4L21.3 29.8C20 30.7 18.9 30.7 17.4 30.3L12.9 28.9C10.7 28.3 10.7 27.3 13 26.4Z"/>
+            </svg>
+            <div class="details"><h3>Telegram</h3><p></p></div>
+          </a>
+          <a class="social glass" data-network="tiktok" target="_blank" rel="noopener noreferrer">
+            <svg class="brand" viewBox="0 0 56 56" aria-hidden="true">
+              <rect width="56" height="56" rx="16" fill="#101117"/>
+              <defs><path id="note" d="M30 11H36C36.5 16.3 39.6 19.6 45 20V26A19 19 0 0 1 36 23V35A11.5 11.5 0 1 1 26 23.5V30A5.2 5.2 0 1 0 30 35Z"/></defs>
+              <use href="#note" x="-1.7" y="-1.6" fill="#27f3ee"/><use href="#note" x="1.5" y="1.7" fill="#fe2856"/><use href="#note" fill="white"/>
+            </svg>
+            <div class="details"><h3>TikTok</h3><p></p></div>
+          </a>
+          <a class="social glass" data-network="instagram" target="_blank" rel="noopener noreferrer">
+            <svg class="brand" viewBox="0 0 56 56" aria-hidden="true">
+              <defs><radialGradient id="ig" cx=".2" cy="1.04" r="1.18">
+                <stop stop-color="#ffdf72"/><stop offset=".27" stop-color="#ff842c"/>
+                <stop offset=".55" stop-color="#f32967"/><stop offset=".8" stop-color="#bd29a9"/>
+                <stop offset="1" stop-color="#6e53e5"/>
+              </radialGradient></defs>
+              <rect width="56" height="56" rx="16" fill="url(#ig)"/>
+              <g fill="none" stroke="white" stroke-width="3.3">
+                <rect x="11.5" y="11.5" width="33" height="33" rx="10"/><circle cx="28" cy="28" r="8.1"/>
+              </g>
+              <circle cx="38.2" cy="17.9" r="2.2" fill="white"/>
+            </svg>
+            <div class="details"><h3>Instagram</h3><p></p></div>
+          </a>
+        </div>
+        <template id="pending">
+          <span class="status">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7V12L15.5 14"/></svg>
+            Ссылка появится позже
+          </span>
+        </template>
+        <template id="visit">
+          <span class="visit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L19 5M6 5H19V18"/></svg>
+            <span class="sr-only">Откроется в новой вкладке</span>
+          </span>
+        </template>
+      </section>
+    </div>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <div class="bio">
+        <h2 id="about-title">Обо мне</h2>
+      </div>
+      <div class="more glass">
+        <div><h3>Кто я</h3><p data-field="identity"></p></div>
+        <div><h3>Чем я занимаюсь</h3><p data-field="activities"></p></div>
+      </div>
+      <a class="up" href="#home">Наверх <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M5 10L12 3L19 10"/></svg></a>
+    </section>
+  </main>
+</body>
+</html>
